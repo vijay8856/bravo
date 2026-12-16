@@ -1,10 +1,15 @@
 {
   "expo": {
-    "name": "bravo-gym",
+     "name": "Bravo 2 Gym",
     "slug": "bravo-gym",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+     "icon": "./assets/bravo-logo.png",
+      "splash": {
+      "image": "./assets/bravo-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#183D8F"
+    },
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
@@ -20,6 +25,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sharing"
+    ]
   }
 }
